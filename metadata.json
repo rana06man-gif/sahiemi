@@ -1,0 +1,6 @@
+{
+  "name": "SahiEMI — Right EMI & Loan Planner",
+  "description": "Plan the right EMI before you sign a loan. Calculate Indian rupee EMIs, check safe income ratios, simulate prepayments, compare loan offers, and export amortization schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
